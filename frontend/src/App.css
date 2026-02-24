@@ -1,0 +1,43 @@
+.App {
+    text-align: center;
+}
+
+.map-container {
+    height: 600px;
+    width: 100%;
+    border: 1px solid #d9d9d9;
+    border-radius: 4px;
+}
+
+.coordinate-form {
+    max-width: 600px;
+    margin: 20px auto;
+    padding: 20px;
+    background: #f5f5f5;
+    border-radius: 8px;
+}
+
+.violation-card {
+    margin-bottom: 16px;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.violation-card:hover {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.stats-card {
+    text-align: center;
+    padding: 20px;
+}
+
+.stats-number {
+    font-size: 32px;
+    font-weight: bold;
+    color: #1890ff;
+}
+
+.detection-progress {
+    margin: 20px 0;
+}
